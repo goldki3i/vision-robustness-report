@@ -1,0 +1,10 @@
+﻿model,type,most_dropped_class,drop_pp,clean_recall,type_avg_recall,second,second_drop_pp,least_dropped_class,least_drop_pp
+ResNet50,noise,horse,45.0,90.0,45.0,automobile,40.0,cat,-2.5
+ResNet50,blur,frog,66.66666666666667,90.0,23.333333333333332,horse,66.66666666666667,cat,-6.666666666666671
+ResNet50,dark,automobile,12.5,80.0,67.5,bird,10.0,dog,-10.0
+CLIP,noise,horse,50.0,100.0,50.0,deer,42.5,automobile,5.0
+CLIP,blur,dog,40.0,90.0,50.0,horse,33.33333333333333,ship,0.0
+CLIP,dark,dog,12.5,90.0,77.5,horse,10.0,ship,-5.0
+DINOv2,noise,horse,37.5,100.0,62.5,bird,30.0,truck,-2.5
+DINOv2,blur,dog,53.333333333333336,90.0,36.666666666666664,deer,36.666666666666664,frog,6.666666666666671
+DINOv2,dark,automobile,7.5,90.0,82.5,bird,5.0,truck,-5.0

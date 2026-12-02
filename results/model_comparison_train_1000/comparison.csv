@@ -1,0 +1,13 @@
+﻿model,condition,accuracy_percent,drop_pp,test_count
+ResNet50,clean,79.0,0.0,100
+ResNet50,noise,31.0,48.00000000000001,100
+ResNet50,blur,41.0,38.00000000000001,100
+ResNet50,dark,78.0,1.0000000000000009,100
+CLIP,clean,90.0,0.0,100
+CLIP,noise,24.0,66.0,100
+CLIP,blur,67.0,23.0,100
+CLIP,dark,87.0,3.0000000000000027,100
+DINOv2,clean,94.0,0.0,100
+DINOv2,noise,48.0,46.0,100
+DINOv2,blur,69.0,25.0,100
+DINOv2,dark,95.0,-1.0000000000000009,100

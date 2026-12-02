@@ -1,0 +1,57 @@
+장치: cpu | batch size: 16
+
+========== ResNet50 =========
+  캐시 사용: v2_ResNet50_train_seed42_clean0_cf5a13534e8a.npy
+ResNet50 seed=42: selected C=10.0
+  캐시 사용: v2_ResNet50_test_clean0_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_noise5_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_noise10_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_noise15_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_noise25_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_blur3_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_blur5_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_blur7_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_dark20_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_dark40_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_dark60_2f04b142e03a.npy
+  캐시 사용: v2_ResNet50_test_dark80_2f04b142e03a.npy
+
+========== CLIP =========
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796142128.638965    3484 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796142134.602360    3484 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+  캐시 사용: v2_CLIP_train_seed42_clean0_cf5a13534e8a.npy
+CLIP seed=42: selected C=10.0
+  캐시 사용: v2_CLIP_test_clean0_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_noise5_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_noise10_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_noise15_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_noise25_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_blur3_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_blur5_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_blur7_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_dark20_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_dark40_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_dark60_2f04b142e03a.npy
+  캐시 사용: v2_CLIP_test_dark80_2f04b142e03a.npy
+
+========== DINOv2 =========
+  캐시 사용: v2_DINOv2_train_seed42_clean0_cf5a13534e8a.npy
+DINOv2 seed=42: selected C=1.0
+  캐시 사용: v2_DINOv2_test_clean0_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_noise5_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_noise10_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_noise15_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_noise25_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_blur3_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_blur5_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_blur7_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_dark20_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_dark40_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_dark60_2f04b142e03a.npy
+  캐시 사용: v2_DINOv2_test_dark80_2f04b142e03a.npy
+
+완료: C:\Users\gbhjb\Downloads\vision_project_robustness_ready\vision_project-main\results\robustness_quick
+summary.csv, per_seed.csv, predictions.csv, settings.txt, severity_curves.png 및 confusion 그래프를 확인하세요.

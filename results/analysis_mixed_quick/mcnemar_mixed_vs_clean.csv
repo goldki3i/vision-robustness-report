@@ -1,0 +1,13 @@
+﻿a,b,seed,condition,level,acc_a,acc_b,only_a_correct,only_b_correct,p_exact,p_holm,significant_holm_0.05
+DINOv2|mixed_trained,DINOv2|clean_trained,42,clean,0,92.0,92.0,0,0,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,5,93.0,92.0,1,0,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,10,87.0,88.0,1,2,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,15,80.0,75.0,8,3,0.2265625,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,25,68.0,56.99999999999999,19,8,0.052238985896110535,0.5746288448572159,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,3,80.0,84.0,2,6,0.2890625,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,5,76.0,70.0,10,4,0.1795654296875,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,7,68.0,56.99999999999999,14,3,0.012725830078125,0.1527099609375,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,20,93.0,92.0,1,0,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,40,92.0,91.0,2,1,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,60,89.0,90.0,0,1,1.0,1.0,False
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,80,88.0,89.0,1,2,1.0,1.0,False

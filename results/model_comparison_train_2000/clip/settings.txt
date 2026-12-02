@@ -1,0 +1,15 @@
+Experiment: CLIP pilot
+Weights: openai/clip-vit-base-patch32
+Feature dimension: 512
+Train count: 2000
+Test count: 100
+Seed: 42
+Additional training sample seeds: 44, 45
+Training images: clean only
+Feature normalization: L2
+Classifier: LogisticRegression, C=1.0
+Noise: sigma=25
+Blur: Gaussian kernel=5x5
+Brightness: beta=-40
+torch: 2.12.0+cpu
+Device: cpu

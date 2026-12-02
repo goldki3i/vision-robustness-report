@@ -1,0 +1,14 @@
+﻿a,b,seed,condition,level,diff_pp,ci95_low,ci95_high
+DINOv2|mixed_trained,DINOv2|clean_trained,42,mCA,,2.777777910232544,0.2222222222222222,5.278472222222218
+DINOv2|mixed_trained,DINOv2|clean_trained,42,clean,0,0.0,0.0,0.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,5,1.0,0.0,3.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,10,-1.0,-4.024999999999999,2.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,15,5.0,-1.0,12.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,noise,25,11.0,1.0,21.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,3,-4.0,-10.0,1.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,5,6.0,-1.0,13.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,blur,7,11.0,3.0,19.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,20,1.0,0.0,3.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,40,1.0,-2.0,5.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,60,-1.0,-3.0,0.0
+DINOv2|mixed_trained,DINOv2|clean_trained,42,dark,80,-1.0,-4.0,2.0

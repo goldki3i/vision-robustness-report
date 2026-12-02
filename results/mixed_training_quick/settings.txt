@@ -1,0 +1,10 @@
+Models: ['DINOv2']
+Train per class: 200
+Test total: 100
+Train seeds: [42]
+Mix kinds: ['clean', 'noise', 'blur', 'dark'] (exactly 25% per class each)
+Mix levels: uniform from {'noise': [5, 10, 15, 25], 'blur': [3, 5, 7], 'dark': [20, 40, 60, 80]}
+Mix assignment RNG seed: 7000+train seed
+Encoder frozen; logistic regression retrained; C by 5-fold CV on training data only
+Baseline: robustness_quick (cv_C, clean-only training)
+DINOv2 seed=42: selected C=1.0

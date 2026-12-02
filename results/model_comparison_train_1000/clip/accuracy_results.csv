@@ -1,0 +1,5 @@
+﻿condition,accuracy_percent,drop_pp,test_count
+clean,90.0,0.0,100
+noise,24.0,66.0,100
+blur,67.0,23.0,100
+dark,87.0,3.0000000000000027,100

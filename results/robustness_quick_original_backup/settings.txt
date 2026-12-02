@@ -1,0 +1,18 @@
+Models: ['ResNet50', 'CLIP', 'DINOv2']
+Weights: {'ResNet50': 'IMAGENET1K_V2', 'CLIP': 'openai/clip-vit-base-patch32', 'DINOv2': 'facebook/dinov2-small'}
+Train per class: 200
+Train total: 2000
+Test per class: 10
+Test total: 100
+Train seeds: [42]
+Severities: {'noise': [5, 10, 15, 25], 'blur': [3, 5, 7], 'dark': [20, 40, 60, 80]}
+C grid: [0.01, 0.1, 1, 10, 100, 1000]
+Training images: clean only; frozen pretrained encoder + logistic regression
+Feature normalization: L2
+Error bars: standard deviation across training seeds
+torch: 2.15.0+cpu
+Device: cpu
+Batch size: 16
+ResNet50 seed=42: selected C=10.0
+CLIP seed=42: selected C=10.0
+DINOv2 seed=42: selected C=1.0

@@ -1,0 +1,34 @@
+run=robustness_quick models=['CLIP', 'DINOv2', 'ResNet50'] seeds=[np.int64(42)] test=100
+PASS summary.csv 행 수 72 == 72
+PASS per_seed.csv 행 수 72 == 72
+PASS predictions.csv 행 수 3,600 == 3,600
+PASS summary 키 중복 없음
+PASS per_seed 키 중복 없음
+PASS predictions 키 중복 없음
+PASS summary 결측 없음
+PASS per_seed 결측 없음
+PASS predictions 결측 없음
+PASS predictions에 모든 모델·Seed·조건 존재 (36/36)
+PASS predictions 재계산 정확도 = per_seed cv_C (비교 36개, 최대 차이 0.0000pp)
+PASS predictions의 correct 열 = (true == predicted)
+PASS summary 평균·SD = per_seed (최대 차이 0.0000, 0.0000)
+PASS 모든 모델·Seed·조건이 sample_indices.npz의 테스트 인덱스(순서 포함)를 사용 (불일치 0)
+PASS 같은 image_index의 정답 라벨이 모든 행에서 같음
+WARN [fixed_C1] ResNet50 seed42 noise25: 예측의 39.0%가 'frog'
+WARN [cv_C] ResNet50 seed42 noise25: 예측의 26.0%가 'frog'
+WARN [fixed_C1] ResNet50 seed42 blur5: 예측의 39.0%가 'bird'
+WARN [cv_C] ResNet50 seed42 blur5: 예측의 39.0%가 'bird'
+WARN [fixed_C1] ResNet50 seed42 blur7: 예측의 70.0%가 'bird'
+WARN [cv_C] ResNet50 seed42 blur7: 예측의 70.0%가 'bird'
+WARN [fixed_C1] CLIP seed42 noise15: 예측의 34.0%가 'frog'
+WARN [fixed_C1] CLIP seed42 noise25: 예측의 70.0%가 'frog'
+WARN [cv_C] CLIP seed42 noise25: 예측의 30.0%가 'frog'
+WARN [cv_C] CLIP seed42 blur7: 예측의 28.0%가 'cat'
+WARN [fixed_C1] DINOv2 seed42 noise25: 예측의 30.0%가 'frog'
+WARN [cv_C] DINOv2 seed42 noise25: 예측의 30.0%가 'frog'
+INFO ResNet50 seed42: C=10.0
+INFO CLIP seed42: C=10.0
+INFO DINOv2 seed42: C=1.0
+PASS settings.txt에 선택 C 3개 기록 (기대 3)
+
+결과: 필수 검사 실패 0개, 경고 12개

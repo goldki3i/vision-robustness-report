@@ -1,0 +1,15 @@
+Experiment: DINOv2 pilot
+Weights: facebook/dinov2-small
+Feature dimension: 384
+Train count: 1000
+Test count: 100
+Seed: 42
+Additional training sample seed: 44
+Training images: clean only
+Feature normalization: L2
+Classifier: LogisticRegression, C=1.0
+Noise: sigma=25
+Blur: Gaussian kernel=5x5
+Brightness: beta=-40
+torch: 2.12.0+cpu
+Device: cpu
