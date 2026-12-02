@@ -1,0 +1,18 @@
+Models: ['ResNet50', 'CLIP', 'DINOv2']
+Train per class: 2000
+Test total: 10000
+Train seeds: [42, 43, 44]
+Mix kinds: ['clean', 'noise', 'blur', 'dark'] (exactly 25% per class each)
+Mix levels: uniform from {'noise': [5, 10, 15, 25], 'blur': [3, 5, 7], 'dark': [20, 40, 60, 80]}
+Mix assignment RNG seed: 7000+train seed
+Encoder frozen; logistic regression retrained; C by 5-fold CV on training data only
+Baseline: robustness_train20000_test10000 (cv_C, clean-only training)
+ResNet50 seed=42: selected C=10.0
+ResNet50 seed=43: selected C=10.0
+ResNet50 seed=44: selected C=10.0
+CLIP seed=42: selected C=100.0
+CLIP seed=43: selected C=10.0
+CLIP seed=44: selected C=10.0
+DINOv2 seed=42: selected C=10.0
+DINOv2 seed=43: selected C=10.0
+DINOv2 seed=44: selected C=10.0

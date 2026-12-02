@@ -2,3 +2,6 @@
 [2026-12-02 12:02:03] 1부 프로세스 종료 감지
 [2026-12-02 12:02:05] verify.py 종료 returncode=0
 [2026-12-02 12:02:38] analyze_robustness.py 종료 returncode=0
+[2026-12-02 15:06:57] step6_mixed_training.py 종료 returncode=0
+[2026-12-02 15:07:34] analyze_mixed.py 종료 returncode=0
+[2026-12-02 15:07:34] 파이프라인 끝
